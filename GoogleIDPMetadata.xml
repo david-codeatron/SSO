@@ -1,24 +1,24 @@
-<?xml version="1.0" encoding="UTF-8"?><md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" entityID="https://accounts.google.com/o/saml2?idpid=C023ktmrt" validUntil="2025-06-10T05:24:04.000Z">
+<?xml version="1.0" encoding="UTF-8"?><md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" entityID="https://accounts.google.com/o/saml2?idpid=C023ktmrt" validUntil="2030-12-25T16:53:17.000Z">
   <md:IDPSSODescriptor WantAuthnRequestsSigned="false" protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
     <md:KeyDescriptor use="signing">
       <ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
         <ds:X509Data>
-          <ds:X509Certificate>MIIDdDCCAlygAwIBAgIGAXKh1d2WMA0GCSqGSIb3DQEBCwUAMHsxFDASBgNVBAoTC0dvb2dsZSBJ
+          <ds:X509Certificate>MIIDdDCCAlygAwIBAgIGAZtblDWIMA0GCSqGSIb3DQEBCwUAMHsxFDASBgNVBAoTC0dvb2dsZSBJ
 bmMuMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MQ8wDQYDVQQDEwZHb29nbGUxGDAWBgNVBAsTD0dv
-b2dsZSBGb3IgV29yazELMAkGA1UEBhMCVVMxEzARBgNVBAgTCkNhbGlmb3JuaWEwHhcNMjAwNjEx
-MDUyNDA0WhcNMjUwNjEwMDUyNDA0WjB7MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEWMBQGA1UEBxMN
+b2dsZSBGb3IgV29yazELMAkGA1UEBhMCVVMxEzARBgNVBAgTCkNhbGlmb3JuaWEwHhcNMjUxMjI2
+MTY1MzE3WhcNMzAxMjI1MTY1MzE3WjB7MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEWMBQGA1UEBxMN
 TW91bnRhaW4gVmlldzEPMA0GA1UEAxMGR29vZ2xlMRgwFgYDVQQLEw9Hb29nbGUgRm9yIFdvcmsx
 CzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A
-MIIBCgKCAQEAxxjT9KtKMFQQ0RRvkrZi0vLQnGnhvJ+yPArXJHrEqwL+KZHlmoEb3CilxfCm8xWv
-QqnIhquEfzyyHYJ0dOTuOXbavfzgZOntulDKVCEIQv0EaoyP6Jwtf7UrfUpenRQbxMzFVfwRtld+
-eTLdLaYpy5cYu1HMNJkbmI8IyNDnSPmFe14c3CvJkTk4AKgkKs4x6+Cl+2xK4TTLRGOGVu7aw4OZ
-Joeuv6FSnKblqhx2+EM9N8nJSeiJ4KEuftA46JMGv22q9Bv33+75fjZWWzvlKSigaMG1s9sPyGvu
-+rc6NmpiCoqLE7awnjAybqUvv9lYVmgkmZQrMEfN3XetO3XmcwIDAQABMA0GCSqGSIb3DQEBCwUA
-A4IBAQBlRTc9IMREpjo++ENNhbpaeNWjPnDvVoUtsU+9UhbfKhCnrS6u8Ru73zQbznidKvoRJUYt
-2J7dMgX48DqfcBIxC3ph4zOaAKDjQ1oso2wQBw+G0MjlZ01GjDEZydRYbPniLBi0Sp1M5dXJ2YYw
-EGz5Tq6rIExq0vfCW3qfno5PxBS4c3FjxWxitBOvk5V/24oIg74jD119myhsfc34TcuywKkfzANh
-1EnR9GgtjW4EYBRRh5iyBIr4t/4cGg4ZQzxa+G6r2SfWBQljVA32ArakO6FtOOVxTMqzLB1ORitb
-cCfE8CumRxWEd2wgLYDnTWtJUuVhg1fFTfL4YNmWQyeX</ds:X509Certificate>
+MIIBCgKCAQEAu9P8+EbvHsYep6WTxBUyCXU72D33hIsp1avV78bp16/EtfyElqQJ3v98B4pnBvfI
+6IID/zNmqAm3bw6PjuV3m5TyqNnP585mCmTW5I3IpV+uyrdj6CiQ/m86so7vO8TNt05UxD7Xeq8A
+ziqW4FgbTvDGriNh5ZoEfbIWOV1gYlKKkivFTwGgaYwylG7YzR/EdZNR2ynaXQwLutSDaPyt5qAZ
+8RuFX+sJAFfm95BFRuk/aAVsCItyRoxN7bWUF8/N+4sA2Pksy+nYANL2EduhF1O//IFq9RFYjXi6
+2ai0YDtpVS7Iwb7JYtdi9q5eZrCFyAFpLaMUtqo/Nsys01HGYwIDAQABMA0GCSqGSIb3DQEBCwUA
+A4IBAQApV23tOz4ZdCOdkYrDvZ+xQC/t7pRK1j/n0Smh+kXQD3HvuWg/xXfS1/t/3OrAMRmNSBUB
+T98I81PVoAmfZRLbeuvs+G2UTi7NYOEttu0ekuS14ug7Wx8mV+H6W0V6LbLVlOIl9ALE81yoJbr3
+rWDwFhHbNYGa8gb3xWkRxD4MwUFKVn8LcSyXu0/hG5Py70HO3V0l4kapSF253uASnJ8bP4HY6iCx
+FqE7U6ggjl8jkAxGuUQEHJMKCMOMyDUeFlionueeoS8FuouVG7vfSITNGNc1tsNpKoleZkms8Z5h
+FnHTYAp/TqpX9P2GREW4S/ECmoWzYjB5CTi/ssEon95d</ds:X509Certificate>
         </ds:X509Data>
       </ds:KeyInfo>
     </md:KeyDescriptor>
